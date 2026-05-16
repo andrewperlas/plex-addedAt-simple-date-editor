@@ -4,14 +4,16 @@ from datetime import datetime, timedelta
 from plexapi.server import PlexServer
 import logging
 import requests
+import uuid
 
 # Setup logging
 logging.basicConfig(level=logging.INFO, format='%(levelname)s: %(message)s')
 
+# Generate UUID to use as a unique identifier
+CLIENT_IDENTIFIER = uuid.uuid4()
+
 # Configuration (consider loading from environment variables or a config file)
 baseurl = ''
-plex_login = ''  # Replace with your Plex login username
-plex_password = ''  # Replace with your Plex login password
 label_name_48h = "HOTFOR48H"  # Replace with your specific label for +48h
 label_name_1month = "ADDED1MONTHAGO"  # Replace with your specific label for 1 month ago
 
